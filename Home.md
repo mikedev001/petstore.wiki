@@ -1,6 +1,6 @@
-Petstore angularjs/rest application
+**# Petstore angularjs/rest application**
 
-Local build/run:
+_Local build/run:_
 
 1) cd {root_projects}/petstore/src/main/resources/public
    npm install
